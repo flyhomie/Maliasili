@@ -1,0 +1,6 @@
+{
+  "name": "Maliasili - Gemstone & Mineral Safari Cadastre",
+  "description": "East Africa's premier Mineral and Gemstone Safari Cadastre featuring interactive mapping, expedition trade routes, dealer directory, legal compliance, and community discoveries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
